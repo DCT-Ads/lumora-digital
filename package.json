@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-marketing-digital",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check js/config.js && node --check js/main.js && node check.js"
+  }
+}
