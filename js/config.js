@@ -80,7 +80,7 @@ const SITE_CONFIG = {
     Para manter o aviso de demonstração, use badge: "Projeto demonstrativo".
   */
   projects: {
-    "dct-nutri": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "dct-nutri.html" },
+    "dct-nutri": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://dct-nutri.vercel.app/LUMORA" },
     "livro-luna": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://deploy-vendas-rho.vercel.app/" },
     "celeiro-financeiro": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://celeiro-financeiro-radar-global.vercel.app/?Semeador" },
     "aprenda-brincando": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://aprenda-brincando-gold.vercel.app/" },
