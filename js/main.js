@@ -538,6 +538,95 @@
     });
   }
 
+  function initPortfolioSound() {
+    var slot = document.getElementById("portfolio-yt-slot");
+    var button = document.getElementById("sound-toggle");
+    if (!slot || !button) return;
+
+    var player = null;
+    var paused = false;
+    var armOnReady = false;
+
+    function paint(playing) {
+      button.setAttribute("aria-pressed", playing ? "true" : "false");
+      button.textContent = playing ? "Pausar som" : "Ouvir";
+    }
+
+    function play() {
+      if (!player || !player.unMute || !player.playVideo) {
+        armOnReady = true;
+        return;
+      }
+      paused = false;
+      armOnReady = false;
+      player.unMute();
+      player.setVolume(80);
+      player.playVideo();
+      paint(true);
+    }
+
+    function silence() {
+      paused = true;
+      armOnReady = false;
+      try {
+        if (player) {
+          player.setVolume(0);
+          player.mute();
+          player.pauseVideo();
+          player.stopVideo();
+        }
+      } catch (err) {}
+      paint(false);
+    }
+
+    window.onYouTubeIframeAPIReady = function () {
+      player = new window.YT.Player("portfolio-yt", {
+        width: 200,
+        height: 200,
+        videoId: "FiJe1dntIvA",
+        playerVars: {
+          autoplay: 0,
+          controls: 0,
+          disablekb: 1,
+          fs: 0,
+          rel: 0,
+          playsinline: 1,
+          loop: 1,
+          playlist: "FiJe1dntIvA",
+          origin: window.location.origin
+        },
+        events: {
+          onReady: function (event) {
+            event.target.mute();
+            if (armOnReady && !paused) play();
+          },
+          onStateChange: function (event) {
+            if (paused && event.data === window.YT.PlayerState.PLAYING) {
+              event.target.mute();
+              event.target.pauseVideo();
+            }
+          }
+        }
+      });
+    };
+
+    var api = document.createElement("script");
+    api.src = "https://www.youtube.com/iframe_api";
+    document.head.appendChild(api);
+
+    document.addEventListener("pointerdown", function (event) {
+      if (paused || button.contains(event.target)) return;
+      play();
+    }, true);
+
+    button.addEventListener("pointerdown", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      if (button.getAttribute("aria-pressed") === "true") silence();
+      else play();
+    }, true);
+  }
+
   applyIdentity();
   applyLogo();
   applyContacts();
@@ -548,4 +637,5 @@
   initFilters();
   initQuoteLinks();
   initForm();
+  initPortfolioSound();
 })();

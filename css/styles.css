@@ -1366,6 +1366,41 @@ a.piece { text-decoration: none; }
   .site-header { background: var(--cream); backdrop-filter: none; }
 }
 
+.portfolio-yt {
+  position: fixed !important;
+  left: -9999px !important;
+  top: 0 !important;
+  width: 200px !important;
+  height: 200px !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+.portfolio-yt iframe {
+  width: 200px !important;
+  height: 200px !important;
+  border: 0 !important;
+  pointer-events: none !important;
+}
+
+.sound-toggle {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 100;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.75rem 1.05rem;
+  background: var(--navy);
+  color: var(--cream);
+  font-weight: 700;
+  box-shadow: 0 12px 28px rgba(24, 43, 74, 0.22);
+}
+
+.sound-toggle[aria-pressed="true"] { background: var(--gold); color: var(--navy); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {

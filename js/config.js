@@ -91,7 +91,7 @@ const SITE_CONFIG = {
     "landing-radar-global": { title: "", description: "", badge: "", image: "", imageAlt: "", url: "" },
     "arte-radar-global": { title: "", description: "", badge: "", image: "", imageAlt: "", url: "" },
     "criativo-meta-ads": { title: "", description: "", badge: "", image: "", imageAlt: "", url: "" },
-    "pagina-vendas-radar": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "pagina-de-vendas.html" },
+    "pagina-vendas-radar": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://radar.rotadomilhao.store/planes" },
     "banner-radar-global": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "banner-radar-global.html" },
     "identidade-visual": { title: "", description: "", badge: "", image: "", imageAlt: "", url: "" },
     "redes-sociais": { title: "", description: "", badge: "", image: "", imageAlt: "", url: "" },
