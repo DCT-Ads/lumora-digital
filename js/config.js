@@ -85,6 +85,7 @@ const SITE_CONFIG = {
     "celeiro-financeiro": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://celeiro-financeiro-radar-global.vercel.app/?Semeador" },
     "aprenda-brincando": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://aprenda-brincando-gold.vercel.app/" },
     "site-nayara": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://nayara-rosa-app.vercel.app/" },
+    "sua-rota": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://sua-rota-passageiros.vercel.app/" },
     "agencia-dct": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "https://agencia-dctnamaluads20.vercel.app/" },
     "saas-radar-global": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "" },
     "google-ads": { title: "", description: "", badge: "Trabalho realizado", image: "", imageAlt: "", url: "" },
